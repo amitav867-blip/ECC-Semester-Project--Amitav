@@ -1,0 +1,26 @@
+{
+  "environment": "Linux-6.18.64-x86_64-with-glibc2.41; Python 3.13.5; cryptography 46.0.4; OpenSSL 3.5.5 27 Jan 2026",
+  "checks": {
+    "ECDH secrets match": true,
+    "HKDF keys match": true,
+    "AES-GCM round trip": true,
+    "ECDSA original accepted": true,
+    "ECDSA altered rejected": true
+  },
+  "benchmark": {
+    "ECC P-256": {
+      "Key generation (ms)": 0.01188,
+      "Signing (ms)": 0.02389,
+      "Verification (ms)": 0.06359,
+      "Public key (DER bytes)": 91,
+      "Signature (bytes)": 70
+    },
+    "RSA 3072": {
+      "Key generation (ms)": 160.17147,
+      "Signing (ms)": 0.76865,
+      "Verification (ms)": 0.04647,
+      "Public key (DER bytes)": 422,
+      "Signature (bytes)": 384
+    }
+  }
+}
